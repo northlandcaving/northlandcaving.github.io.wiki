@@ -6,8 +6,8 @@ v0.1 - first test publish of a working page
 
 v0.11 - issue in prev version fixed
 
-- when linking CSS or JS pages, use following structure:
+- when linking CSS or JS pages, use following link method:
 
-<link rel="stylesheet" type="text/css" href="https://cavesareunderground.github.io/styles.css">
+- https://cavesareunderground.github.io/styles.css
 
 - page works as tested off site
